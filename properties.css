@@ -1,0 +1,175 @@
+.properties-footer-section {
+    background: linear-gradient(135deg, #e0eafc 0%, #38ef7d 100%);
+    position: relative;
+    overflow: hidden;
+    margin: 3rem auto 0 auto;
+    border-radius: 24px 24px 0 0;
+    box-shadow: 0 4px 32px rgba(26,115,232,0.10), 0 1.5px 8px rgba(56,239,125,0.08);
+    text-align: center;
+    padding: 3rem 1.5rem 2.5rem 1.5rem;
+    max-width: 950px;
+    z-index: 2;
+}
+
+.properties-footer-section::before,
+.properties-footer-section::after {
+    content: '';
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    opacity: 0.35;
+    pointer-events: none;
+    z-index: 0;
+}
+.properties-footer-section::before {
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle at 20% 40%, #1a73e8 0%, #38ef7d 100%);
+    top: -100px;
+    left: -100px;
+}
+.properties-footer-section::after {
+    width: 220px;
+    height: 220px;
+    background: radial-gradient(circle at 80% 80%, #38ef7d 0%, #e0eafc 100%);
+    bottom: -60px;
+    right: -60px;
+}
+
+.properties-footer-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-property-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 4px 24px rgba(26,115,232,0.13);
+    margin-bottom: 1.5rem;
+    border: 4px solid #fff;
+    background: #fff;
+}
+
+.properties-footer-content h2 {
+    color: #1a73e8;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 8px rgba(26,115,232,0.08);
+}
+
+.properties-footer-content p {
+    color: #222;
+    font-size: 1.15rem;
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+}
+
+.footer-cta-btn {
+    display: inline-block;
+    background: linear-gradient(90deg, #1a73e8 0%, #38ef7d 100%);
+    color: #fff;
+    padding: 0.9rem 2.2rem;
+    border-radius: 22px;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 8px rgba(26,115,232,0.08);
+    transition: background 0.2s, color 0.2s, transform 0.15s;
+    margin-top: 0.5rem;
+}
+.footer-cta-btn:hover {
+    background: linear-gradient(90deg, #38ef7d 0%, #1a73e8 100%);
+    color: #fff;
+    transform: scale(1.04);
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    .properties-footer-section {
+        padding: 2rem 0.5rem 1.5rem 0.5rem;
+        max-width: 98vw;
+    }
+    .footer-property-img {
+        width: 80px;
+        height: 80px;
+    }
+    .properties-footer-content h2 {
+        font-size: 1.2rem;
+    }
+    .properties-footer-content p {
+        font-size: 1rem;
+    }
+}/* Add to your properties.css file */
+.property-upload-section {
+    background: linear-gradient(120deg, #e0eafc 60%, #cfdef3 100%);
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(26,115,232,0.08);
+    padding: 2rem 1rem;
+    margin: 2rem auto;
+    max-width: 400px;
+    text-align: center;
+}
+
+.property-upload-section h3 {
+    color: #1a73e8;
+    margin-bottom: 1.2rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.property-photo-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.upload-label {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    background: #fff;
+    color: #1a73e8;
+    border-radius: 22px;
+    padding: 0.7rem 1.5rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(26,115,232,0.08);
+    transition: background 0.2s, color 0.2s;
+}
+.upload-label i {
+    font-size: 1.5rem;
+}
+.upload-label:hover {
+    background: #1a73e8;
+    color: #fff;
+}
+
+.property-photo-form input[type="file"] {
+    display: none;
+}
+
+.upload-btn {
+    background: linear-gradient(90deg, #1a73e8 0%, #38ef7d 100%);
+    color: #fff;
+    padding: 0.7rem 2rem;
+    border-radius: 22px;
+    font-weight: 600;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.15s;
+}
+.upload-btn:hover {
+    background: linear-gradient(90deg, #38ef7d 0%, #1a73e8 100%);
+    transform: scale(1.04);
+}

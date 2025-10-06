@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - RentMeIndia.com</title>
+    <link rel="stylesheet" href="contactus.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="contact-header">
+        <h1>Contact RentMeIndia.com</h1>
+        <p>We’re here to help you! Reach out to us for any queries, support, or feedback.</p>
+    </header>
+
+    <section class="contact-main">
+        <div class="contact-form-section float-box">
+            <h2>Send Us a Message</h2>
+            <form class="contact-form" action="#" method="post" autocomplete="on">
+                <div class="form-group">
+                    <label for="name"><i class="fa fa-user"></i> Name*</label>
+                    <input type="text" id="name" name="name" required placeholder="Your Name">
+                </div>
+                <div class="form-group">
+                    <label for="email"><i class="fa fa-envelope"></i> Email*</label>
+                    <input type="email" id="email" name="email" required placeholder="Your Email">
+                </div>
+                <div class="form-group">
+                    <label for="phone"><i class="fa fa-phone"></i> Phone*</label>
+                    <input type="tel" id="phone" name="phone" required placeholder="Your Phone Number">
+                </div>
+                <div class="form-group">
+                    <label for="subject"><i class="fa fa-comment"></i> Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Subject">
+                </div>
+                <div class="form-group">
+                    <label for="message"><i class="fa fa-message"></i> Message*</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Type your message"></textarea>
+                </div>
+                <button type="submit" class="cta-btn">Send Message</button>
+            </form>
+        </div>
+
+        <div class="contact-info-section float-box">
+            <h2>Contact Information</h2>
+            <ul class="contact-info-list">
+                <li><i class="fa fa-map-marker-alt"></i> 123, Main Street, Noida Sector-62, UP, 201301, India</li>
+                <li><i class="fa fa-envelope"></i> support@rentmeindia.com</li>
+                <li><i class="fa fa-phone"></i> +91 9899 048 997</li>
+                <li><i class="fa fa-clock"></i> Mon - Sat: 9:00 AM - 7:00 PM</li>
+            </ul>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+            <!-- Add this inside your .contact-info-section, after the contact-info-list -->
+<div class="office-map">
+    <a href="https://www.google.com/maps?q=123+Main+Street,+Noida+Sector-62,+UP,+201301,+India" target="_blank" class="map-link">
+        <i class="fa-solid fa-map-location-dot"></i>
+        View on Google Maps
+    </a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=123+Main+Street,+Noida+Sector-62,+UP,+201301,+India" target="_blank" class="live-location-btn">
+        <i class="fa-solid fa-location-arrow"></i>
+        Live Location
+    </a>
+</div>
+    <section class="faq-section float-box">
+        <h2>Frequently Asked Questions</h2>
+        <ul class="faq-list">
+            <li>
+                <strong>How do I rent a product?</strong>
+                <p>Simply fill out the contact form or call us. Our team will guide you through the process.</p>
+            </li>
+            <li>
+                <strong>What documents are required?</strong>
+                <p>Generally, a valid ID proof and address proof are required. For some products, additional documents may be needed.</p>
+            </li>
+            <li>
+                <strong>Can I request a callback?</strong>
+                <p>Yes! Just mention it in your message or check the callback option in the form.</p>
+            </li>
+        </ul>
+    </section>
+
+    <footer class="footer-section">
+        <div class="footer-content">
+            <div class="footer-logo">
+                <i class="fa-solid fa-house-chimney"></i> RentMeIndia.com
+            </div>
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contactus.html">Contact</a>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p class="footer-copy">&copy; 2025 RentMeIndia.com. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

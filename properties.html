@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties - RentMeIndia.com</title>
+    <link rel="stylesheet" href="properties.css">   
+</head>
+     <section>
+        <!-- Add this inside your properties.html where users can upload a property photo -->
+<div class="property-upload-section">
+    <h3>Upload Property Photo</h3>
+    <form class="property-photo-form" enctype="multipart/form-data">
+        <label for="property-photo" class="upload-label">
+            <i class="fa-solid fa-camera"></i> 
+            <span>Take or Choose Photo</span>
+        </label>
+        <input type="file" id="property-photo" name="property-photo" accept="image/*" capture="environment" required>
+        <button type="submit" class="upload-btn">Upload</button>
+    </form>
+</div>
+     </section>
+<body>
+    <footer class="properties-footer-section">
+        <div class="properties-footer-content">
+            <img src="./Properties Images.jpg" alt="Properties" class="footer-property-img">
+            <h2>Find Your Dream Property with RentMe India</h2>
+            <p>Discover a wide range of properties for rent across India. Quality, trust, and satisfaction—guaranteed.</p>
+            <a href="properties.html" class="footer-cta-btn">Browse Properties</a>
+        </div>
+    </footer>
+</body>
+</html>
